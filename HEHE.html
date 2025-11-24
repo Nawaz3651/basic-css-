@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My CSS Portfolio</title>
+
+  <style>
+    /* ------------------------------
+       1️⃣ BASIC PAGE STYLING
+    ------------------------------ */
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f0f4f8;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    /* ------------------------------
+       2️⃣ NAVIGATION BAR
+    ------------------------------ */
+    nav {
+      background-color: #004d99;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 30px;
+    }
+
+    nav h2 {
+      color: white;
+      margin: 0;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #ffcc00;
+    }
+
+    /* ------------------------------
+       3️⃣ HERO SECTION
+    ------------------------------ */
+    .hero {
+      background: linear-gradient(to right, #0073e6, #00aaff);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      text-transform: uppercase;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-top: 10px;
+    }
+
+    .hero button {
+      background-color: white;
+      color: #0073e6;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 20px;
+      transition: background-color 0.3s;
+    }
+
+    .hero button:hover {
+      background-color: #cce7ff;
+    }
+
+    /* ------------------------------
+       4️⃣ ABOUT SECTION (FLEXBOX)
+    ------------------------------ */
+    .about {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      padding: 50px 20px;
+      background-color: white;
+    }
+
+    .about img {
+      width: 250px;
+      border-radius: 50%;
+      margin: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    .about-text {
+      max-width: 400px;
+      margin: 20px;
+    }
+
+    .about-text h2 {
+      color: #004d99;
+      text-decoration: underline;
+    }
+
+    /* ------------------------------
+       5️⃣ SKILLS SECTION (BOX MODEL)
+    ------------------------------ */
+    .skills {
+      background-color: #e6f2ff;
+      padding: 50px 20px;
+    }
+
+    .skills h2 {
+      text-align: center;
+      color: #004d99;
+      margin-bottom: 30px;
+    }
+
+    .skill-box {
+      background-color: white;
+      border: 2px solid #0073e6;
+      border-radius: 10px;
+      width: 200px;
+      margin: 15px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .skill-box:hover {
+      transform: scale(1.05);
+    }
+
+    .skill-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    /* ------------------------------
+       6️⃣ FOOTER SECTION
+    ------------------------------ */
+    footer {
+      background-color: #004d99;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+
+    footer a {
+      color: #ffcc00;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    /* ------------------------------
+       7️⃣ RESPONSIVE DESIGN
+    ------------------------------ */
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 28px; }
+      .about { flex-direction: column; }
+      .skill-box { width: 90%; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVIGATION BAR -->
+  <nav>
+    <h2>My Portfolio</h2>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Skills</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <h1>Hello, I'm Nawaz Azam</h1>
+    <p>Web Developer | Designer | Educator</p>
+    <button>View My Work</button>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="about">
+    <img src="WhatsApp Image 2025-11-24 at 3.19.37 PM.jpeg" alt="" width="200px" height="500">
+    <div class="about-text">
+      <h2>About Me</h2>
+      <p>
+        I’m a passionate web developer with a love for clean design and efficient code.
+        I specialize in front-end technologies like HTML, CSS, and JavaScript,
+        and enjoy creating responsive and user-friendly web pages.
+      </p>
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section class="skills">
+    <h2>My Skills</h2>
+    <div class="skill-container">
+      <div class="skill-box">HTML5</div>
+      <div class="skill-box">CSS3</div>
+      <div class="skill-box">JavaScript</div>
+      <div class="skill-box">React</div>
+      <div class="skill-box">Python</div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Connect with me on 
+      <a href="#">LinkedIn</a> | 
+      <a href="#">GitHub</a>
+    </p>
+    <p>&copy; 2025 My Portfolio</p>
+  </footer>
+
+</body>
+</html>
